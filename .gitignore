@@ -1,0 +1,13 @@
+# Build output
+/release/
+/dist/
+
+# Dependencies
+/node_modules/
+bun.lock
+
+# OS
+.DS_Store
+
+# Tooling
+/.playwright-mcp/
